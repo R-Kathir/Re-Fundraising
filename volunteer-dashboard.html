@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Dashboard - Fundraising</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="shared.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="dashboard-layout">
+
+        <aside class="dash-sidebar" id="sidebar">
+            <a href="index.html" class="sidebar-brand">
+                <img src="./assets/Stackly-logo-green.webp" alt="logo" class="logo">
+            </a>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-target="tab-overview">
+                    <span class="material-icons">dashboard</span> Dashboard
+                </button>
+                <button class="nav-item" data-target="tab-history">
+                    <span class="material-icons">history</span> Activity Log
+                </button>
+                <button class="nav-item" data-target="tab-events">
+                    <span class="material-icons">event</span> Upcoming Events
+                </button>
+                <button class="nav-item" data-target="tab-impact">
+                    <span class="material-icons">show_chart</span> Your Impact
+                </button>
+                <button class="nav-item" data-target="tab-profile">
+                    <span class="material-icons">person</span> Profile & Skills
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-btn" style="background: none; color: #94A3B8;">
+                    <span class="material-icons">home</span> Back to Home
+                </a>
+                <a href="login.html" class="logout-btn">
+                    <span class="material-icons">logout</span> Log Out
+                </a>
+            </div>
+        </aside>
+
+        <main class="dash-main">
+
+            <header class="dash-header">
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="material-icons">menu</span>
+                </button>
+                <div class="greeting">
+                    <h1>Hi <span id="userName">Alex!</span>, ready to make impact? 👋</h1>
+                    <p>Your volunteer journey summary this year.</p>
+                </div>
+                <div class="user-avatar">
+                    <div>
+                        <span class="material-icons" style="font-size: 32px;">account_circle</span>
+                    </div>
+                    <div class="avatar-details">
+                        <div class="user-char" id="user-char"></div>
+                        <div class="user-overlay">
+                            <div class="user-mail" id="user-mail"></div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dash-content">
+                <div id="tab-overview" class="dash-tab active-tab">
+                    <div class="metric-grid">
+                        <div class="metric-card">
+                            <div class="metric-icon"><span class="material-icons"
+                                    style="color: #10B981;">access_time</span></div>
+                            <div class="metric-data">
+                                <p>Total Hours</p>
+                                <h3>156</h3>
+                                <small style="color: #10B981;">+12 this month</small>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon"><span class="material-icons" style="color: #3B82F6;">event</span>
+                            </div>
+                            <div class="metric-data">
+                                <p>Events Attended</p>
+                                <h3>23</h3>
+                                <small style="color: #3B82F6;">8 upcoming</small>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon"><span class="material-icons" style="color: #F59E0B;">groups</span>
+                            </div>
+                            <div class="metric-data">
+                                <p>People Helped</p>
+                                <h3>1,240</h3>
+                                <small style="color: #F59E0B;">Avg 53/event</small>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon"><span class="material-icons"
+                                    style="color: #8B5CF6;">emoji_events</span></div>
+                            <div class="metric-data">
+                                <p>Badges Earned</p>
+                                <h3>5</h3>
+                                <small style="color: #8B5CF6;">Leader level</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-panel" style="margin-top: 32px;">
+                        <div class="panel-header">
+                            <h3>Recent Activities</h3>
+                            <a href="404page.html" class="btn-outline-sm">View All</a>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon green"><span class="material-icons">check_circle</span></div>
+                                <div class="activity-details">
+                                    <h4>Food Distribution - Completed</h4>
+                                    <p>Central Park Community Center • 4.5 hours</p>
+                                </div>
+                                <div class="activity-amount" style="color: #10B981;">+4.5h</div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon blue"><span class="material-icons">pending</span></div>
+                                <div class="activity-details">
+                                    <h4>Youth Mentorship • Tomorrow</h4>
+                                    <p>Local Library • 3 hours • Confirmed</p>
+                                </div>
+                                <a href="404page.html" class="btn-outline-sm">View Details</a>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon orange"><span class="material-icons">thumb_up</span></div>
+                                <div class="activity-details">
+                                    <h4>Badge Earned: Team Leader</h4>
+                                    <p>Led 5+ events successfully</p>
+                                </div>
+                                <div class="activity-amount">🏆 New!</div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon purple"><span class="material-icons">schedule</span></div>
+                                <div class="activity-details">
+                                    <h4>Skill Verified</h4>
+                                    <p>Added First Aid certification</p>
+                                </div>
+                                <div class="activity-amount">Verified</div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon yellow"><span class="material-icons">event_available</span>
+                                </div>
+                                <div class="activity-details">
+                                    <h4>New Event Invitation</h4>
+                                    <p>Disaster Relief Training • RSVP needed</p>
+                                </div>
+                                <a href="404page.html" class="btn-outline-sm">RSVP</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-history" class="dash-tab">
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Your Activity Log</h3>
+                            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                                <select style="padding: 10px 16px; border: 1px solid #E2E8F0; border-radius: 8px;">
+                                    <option>All Types</option>
+                                    <option>Fundraising</option>
+                                    <option>Outreach</option>
+                                    <option>Training</option>
+                                </select>
+                                <a href="404page.html" class="btn-primary"><span class="material-icons">download</span>
+                                    Export</a>
+                            </div>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="history-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Event</th>
+                                        <th>Hours</th>
+                                        <th>Location</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Oct 15</td>
+                                        <td>Food Distribution</td>
+                                        <td><strong>4.5h</strong></td>
+                                        <td>Community Center</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Oct 8</td>
+                                        <td>Youth Workshop</td>
+                                        <td><strong>3h</strong></td>
+                                        <td>Local Library</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sep 28</td>
+                                        <td>Park Cleanup</td>
+                                        <td><strong>6h</strong></td>
+                                        <td>City Park</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sep 20</td>
+                                        <td>First Aid Training</td>
+                                        <td><strong>2h</strong></td>
+                                        <td>Training Center</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sep 12</td>
+                                        <td>Senior Care Visit</td>
+                                        <td><strong>3.5h</strong></td>
+                                        <td>Nursing Home</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Aug 25</td>
+                                        <td>Fundraising Walk</td>
+                                        <td><strong>5h</strong></td>
+                                        <td>Downtown</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="5" style="padding: 24px; text-align: center;">
+                                            <a href="404page.html" class="btn-primary" style="width: 250px;">Load More
+                                                Activities</a>
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-events" class="dash-tab">
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Upcoming Events (3)</h3>
+                            <a href="404page.html" class="btn-primary"><span class="material-icons">add</span> Find More
+                                Events</a>
+                        </div>
+                        <div class="events-grid grid">
+                            <div class="event-card"
+                                style="border-radius: 20px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.08); border: 1px solid #E2E8F0;">
+                                <div
+                                    style="height: 220px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 32px; color: white; position: relative;">
+                                    <div
+                                        style="position: absolute; top: 24px; right: 24px; background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-size: 0.85rem;">
+                                        Tomorrow</div>
+                                    <div>
+                                        <h3 style="margin: 0 0 8px 0; font-size: 1.5rem;">Youth Mentorship</h3>
+                                        <p style="margin: 0 0 16px 0; opacity: 0.9;">Help students with homework</p>
+                                        <div
+                                            style="display: flex; justify-content: space-between; align-items: center;">
+                                            <div style="font-size: 1.25rem; font-weight: 700;">3h</div>
+                                            <div
+                                                style="padding: 8px 16px; background: rgba(255,255,255,0.2); border-radius: 20px; font-size: 0.9rem;">
+                                                6 spots left</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="padding: 24px;">
+                                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                                        <span class="material-icons"
+                                            style="color: #10B981; font-size: 24px;">location_on</span>
+                                        <div>
+                                            <div style="font-weight: 600;">Local Library</div>
+                                            <div style="color: #94A3B8; font-size: 0.85rem;">2:00 PM - 5:00 PM</div>
+                                        </div>
+                                    </div>
+                                    <div style="color: #64748B; margin-bottom: 24px; line-height: 1.6;">Work with middle
+                                        school students on math and reading. No experience required, training provided.
+                                    </div>
+                                    <a href="404page.html" class="btn-primary" style="width: 100%;">Confirm
+                                        Attendance</a>
+                                </div>
+                            </div>
+
+                            <div class="event-card"
+                                style="border-radius: 20px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.08); border: 1px solid #E2E8F0;">
+                                <div
+                                    style="height: 220px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); padding: 32px; color: white; position: relative;">
+                                    <div
+                                        style="position: absolute; top: 24px; right: 24px; background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-size: 0.85rem;">
+                                        Sat, Oct 25</div>
+                                    <div>
+                                        <h3 style="margin: 0 0 8px 0; font-size: 1.5rem;">Food Distribution</h3>
+                                        <p style="margin: 0 0 16px 0; opacity: 0.9;">Pack meals for families</p>
+                                        <div
+                                            style="display: flex; justify-content: space-between; align-items: center;">
+                                            <div style="font-size: 1.25rem; font-weight: 700;">4h</div>
+                                            <div
+                                                style="padding: 8px 16px; background: rgba(255,255,255,0.2); border-radius: 20px; font-size: 0.9rem;">
+                                                12 spots left</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="padding: 24px;">
+                                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                                        <span class="material-icons"
+                                            style="color: #10B981; font-size: 24px;">room</span>
+                                        <div>
+                                            <div style="font-weight: 600;">Community Kitchen</div>
+                                            <div style="color: #94A3B8; font-size: 0.85rem;">9:00 AM - 1:00 PM</div>
+                                        </div>
+                                    </div>
+                                    <div style="color: #64748B; margin-bottom: 24px; line-height: 1.6;">Pack 500+ meals
+                                        for local families in need. Great team activity, all ages welcome.</div>
+                                    <a href="404page.html" class="btn-primary" style="width: 100%;">Join Event</a>
+                                </div>
+                            </div>
+
+                            <div class="event-card"
+                                style="border-radius: 20px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.08); border: 1px solid #E2E8F0;">
+                                <div
+                                    style="height: 220px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); padding: 32px; color: white; position: relative;">
+                                    <div
+                                        style="position: absolute; top: 24px; right: 24px; background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-size: 0.85rem;">
+                                        Next Week</div>
+                                    <div>
+                                        <h3 style="margin: 0 0 8px 0; font-size: 1.5rem;">Disaster Training</h3>
+                                        <p style="margin: 0 0 16px 0; opacity: 0.9;">Emergency response cert</p>
+                                        <div
+                                            style="display: flex; justify-content: space-between; align-items: center;">
+                                            <div style="font-size: 1.25rem; font-weight: 700;">6h</div>
+                                            <div
+                                                style="padding: 8px 16px; background: rgba(255,255,255,0.2); border-radius: 20px; font-size: 0.9rem;">
+                                                Limited spots</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="padding: 24px;">
+                                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                                        <span class="material-icons"
+                                            style="color: #10B981; font-size: 24px;">local_fire_department</span>
+                                        <div>
+                                            <div style="font-weight: 600;">Training Center</div>
+                                            <div style="color: #94A3B8; font-size: 0.85rem;">Sat 9AM - 3PM</div>
+                                        </div>
+                                    </div>
+                                    <div style="color: #64748B; margin-bottom: 24px; line-height: 1.6;">Get certified in
+                                        disaster response. Earn Disaster Ready badge upon completion.</div>
+                                    <a href="404page.html" class="btn-primary" style="width: 100%;">Register Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-impact" class="dash-tab">
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Your Volunteer Impact</h3>
+                            <a href="404page.html" class="btn-outline-sm">View Impact Report</a>
+                        </div>
+                        <div class="impact-grid grid">
+                            <div class="impact-card"
+                                style="border-radius: 24px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,0.1);">
+                                <div
+                                    style="height: 240px; background: linear-gradient(135deg, #10B981 0%, #059669 100%); padding: 40px; color: white;">
+                                    <div style="font-size: 3rem; font-weight: 700; margin-bottom: 8px;">1,240</div>
+                                    <div style="font-size: 1.1rem; opacity: 0.95;">People helped through your efforts
+                                    </div>
+                                </div>
+                                <div style="padding: 32px;">
+                                    <h4 style="margin: 0 0 16px 0; font-size: 1.3rem;">Total Community Impact</h4>
+                                    <div
+                                        style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0;">
+                                        <div>
+                                            <div style="font-size: 2rem; font-weight: 700; color: #10B981;">156h</div>
+                                            <div style="color: #64748B;">Total hours volunteered</div>
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 2rem; font-weight: 700; color: #3B82F6;">23</div>
+                                            <div style="color: #64748B;">Events participated</div>
+                                        </div>
+                                    </div>
+                                    <div
+                                        style="background: #F8FAFC; border-radius: 16px; padding: 20px; margin-top: 24px;">
+                                        <div style="font-weight: 600; margin-bottom: 8px;">Impact Multiplier</div>
+                                        <div style="font-size: 1.4rem; color: #10B981; font-weight: 700;">7.9x</div>
+                                        <small style="color: #94A3B8;">Your 156h = 1,240 people helped</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="impact-card"
+                                style="border-radius: 24px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,0.1);">
+                                <div
+                                    style="height: 240px; background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%); padding: 40px; color: white;">
+                                    <div style="font-size: 3rem; font-weight: 700; margin-bottom: 8px;">5</div>
+                                    <div style="font-size: 1.1rem; opacity: 0.95;">Badges & Certifications</div>
+                                </div>
+                                <div style="padding: 32px;">
+                                    <h4 style="margin: 0 0 24px 0; font-size: 1.3rem;">Your Achievements</h4>
+                                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                                        <div
+                                            style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px;">
+                                            <div
+                                                style="width: 48px; height: 48px; background: linear-gradient(135deg, #F59E0B, #D97706); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.1rem; font-weight: 600;">
+                                                🏆</div>
+                                            <div>
+                                                <div style="font-weight: 600;">Team Leader</div>
+                                                <div style="color: #94A3B8; font-size: 0.9rem;">Led 5+ events</div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px;">
+                                            <div
+                                                style="width: 48px; height: 48px; background: linear-gradient(135deg, #10B981, #059669); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.9rem;">
+                                                ✓</div>
+                                            <div>
+                                                <div style="font-weight: 600;">First Aid Certified</div>
+                                                <div style="color: #94A3B8; font-size: 0.9rem;">Expires Dec 2026</div>
+                                            </div>
+                                        </div>
+                                        <div
+                                            style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px;">
+                                            <div
+                                                style="width: 48px; height: 48px; background: linear-gradient(135deg, #8B5CF6, #7C3AED); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.1rem;">
+                                                ⭐</div>
+                                            <div>
+                                                <div style="font-weight: 600;">Rising Star</div>
+                                                <div style="color: #94A3B8; font-size: 0.9rem;">Top 10% volunteers</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <a href="404page.html" class="btn-primary"
+                                        style="width: 100%; margin-top: 24px;">View Full
+                                        Profile</a>
+                                </div>
+                            </div>
+
+                            <div class="impact-card full-width"
+                                style="grid-column: 1 / -1; border-radius: 24px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,0.1);">
+                                <div
+                                    style="padding: 40px; background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);">
+                                    <h3 style="margin: 0 0 24px 0; color: #0F172A;">Monthly Hours Tracker</h3>
+                                    <div style="display: flex; align-items: center; gap: 32px;">
+                                        <div style="flex: 1;">
+                                            <div
+                                                style="height: 12px; background: #E2E8F0; border-radius: 8px; overflow: hidden; margin-bottom: 8px;">
+                                                <div
+                                                    style="height: 100%; width: 78%; background: linear-gradient(90deg, #10B981, #059669);">
+                                                </div>
+                                            </div>
+                                            <div
+                                                style="font-size: 2.5rem; font-weight: 700; color: #0F172A; margin-bottom: 8px;">
+                                                31.5h</div>
+                                            <div style="color: #64748B;">October • Goal: 40h</div>
+                                        </div>
+                                        <div style="text-align: center;">
+                                            <div style="font-size: 3rem; color: #10B981;">👏</div>
+                                            <div style="font-weight: 600; color: #0F172A;">You're crushing it!</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-profile" class="dash-tab">
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Profile & Availability</h3>
+                        </div>
+
+                        <div class="grid">
+                            <div>
+                                <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 32px;">
+                                    <div
+                                        style="width: 96px; height: 96px; background: linear-gradient(135deg, #10B981, #059669); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 2.5rem; font-weight: 700;">
+                                        A</div>
+                                    <div>
+                                        <h2 style="margin: 0; font-size: 2rem;">Alex Rivera</h2>
+                                        <div style="color: #64748B; margin-top: 4px;">alex.rivera@email.com</div>
+                                    </div>
+                                </div>
+                                <div style="margin-bottom: 40px;">
+                                    <h4 style="color: #0F172A; margin-bottom: 20px;">Skills & Interests</h4>
+                                    <div
+                                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;">
+                                        <div
+                                            style="padding: 16px 20px; border: 1px solid #E2E8F0; border-radius: 12px; background: #F8FAFC;">
+                                            <span class="material-icons"
+                                                style="color: #10B981; font-size: 20px; vertical-align: middle; margin-right: 8px;">groups</span>
+                                            Group Leadership
+                                        </div>
+                                        <div
+                                            style="padding: 16px 20px; border: 1px solid #E2E8F0; border-radius: 12px; background: #F8FAFC;">
+                                            <span class="material-icons"
+                                                style="color: #F59E0B; font-size: 20px; vertical-align: middle; margin-right: 8px;">local_hospital</span>
+                                            First Aid
+                                        </div>
+                                        <div
+                                            style="padding: 16px 20px; border: 1px solid #E2E8F0; border-radius: 12px; background: #F8FAFC;">
+                                            <span class="material-icons"
+                                                style="color: #3B82F6; font-size: 20px; vertical-align: middle; margin-right: 8px;">language</span>
+                                            Spanish Speaker
+                                        </div>
+                                    </div>
+                                    <a href="404page.html" class="btn-outline-sm" style="margin-top: 20px;">+ Add
+                                        Skill</a>
+                                </div>
+                                <div>
+                                    <h4 style="color: #0F172A; margin-bottom: 20px;">Weekly Availability</h4>
+                                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;">
+                                        <label
+                                            style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px; cursor: pointer;">
+                                            <input type="checkbox" checked>
+                                            Weekdays after 5PM
+                                        </label>
+                                        <label
+                                            style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px; cursor: pointer;">
+                                            <input type="checkbox">
+                                            Weekends
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div
+                                    style="background: linear-gradient(135deg, #10B981, #059669); color: white; padding: 32px; border-radius: 20px; margin-bottom: 32px;">
+                                    <h3 style="margin: 0 0 16px 0;">Volunteer Level: Leader</h3>
+                                    <div style="font-size: 2.5rem; font-weight: 700;">156h</div>
+                                    <div style="opacity: 0.9;">Total Impact Hours</div>
+                                    <div
+                                        style="height: 8px; background: rgba(255,255,255,0.2); border-radius: 4px; margin-top: 20px; overflow: hidden;">
+                                        <div style="height: 100%; width: 78%; background: white;"></div>
+                                    </div>
+                                    <small style="opacity: 0.8;">Next: Champion (250h)</small>
+                                </div>
+
+                                <div
+                                    style="background: white; border: 1px solid #E2E8F0; border-radius: 20px; padding: 32px;">
+                                    <h4 style="margin: 0 0 24px 0; color: #0F172A;">Quick Actions</h4>
+                                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                                        <a href="404page.html" class="btn-primary">📅 Find Events</a>
+                                        <a href="404page.html" class="btn-outline-sm">✏️ Log Hours</a>
+                                        <a href="404page.html" class="btn-outline-sm">👥 Invite Friends</a>
+                                        <a href="404page.html" class="btn-outline-sm">📊 Impact Report</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            style="margin-top: 48px; padding-top: 40px; border-top: 1px solid #F1F5F9; display: flex; gap: 20px; justify-content: flex-end;">
+                            <a href="404page.html" class="btn-outline-sm"
+                                style="padding: 16px 32px; min-width: 140px;">Cancel</a>
+                            <a href="404page.html" class="btn-primary"
+                                style="padding: 16px 32px; min-width: 140px;">Save
+                                Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sessMail = sessionStorage.getItem("userMail") || "user@thestackly.com"
+            document.getElementById("user-mail").textContent = sessMail;
+            document.getElementById("user-char").textContent = sessMail[0].toUpperCase();
+
+            function getNameFromEmail(email) {
+                let namePart = email.split("@")[0];
+                namePart = namePart.replace(/[\d._-]/g, " ").trim();
+                return namePart.split(" ").map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+            }
+
+            const userName = getNameFromEmail(sessMail);
+            document.getElementById("userName").textContent = userName;
+
+            const navItems = document.querySelectorAll('.nav-item');
+            const dashTabs = document.querySelectorAll('.dash-tab');
+            const sidebar = document.getElementById('sidebar');
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+
+            navItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    navItems.forEach(btn => btn.classList.remove('active'));
+                    dashTabs.forEach(tab => tab.classList.remove('active-tab'));
+
+                    item.classList.add('active');
+                    const targetId = item.getAttribute('data-target');
+                    document.getElementById(targetId).classList.add('active-tab');
+
+                    if (window.innerWidth <= 992) {
+                        sidebar.classList.remove('mobile-active');
+                    }
+                });
+            });
+
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    sidebar.classList.toggle('mobile-active');
+                });
+            }
+
+            document.addEventListener('click', (event) => {
+                const isClickInsideSidebar = sidebar.contains(event.target);
+                const isClickOnMenuBtn = mobileMenuBtn.contains(event.target);
+                if (!isClickInsideSidebar && !isClickOnMenuBtn && sidebar.classList.contains('mobile-active')) {
+                    sidebar.classList.remove('mobile-active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

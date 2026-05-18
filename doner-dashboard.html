@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doner Dashboard - Fundraising</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="shared.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="dashboard-layout">
+
+        <aside class="dash-sidebar" id="sidebar">
+            <a href="index.html" class="sidebar-brand">
+                <img src="./assets/Stackly-logo-green.webp" alt="Logo" class="logo">
+            </a>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-target="tab-overview">
+                    <span class="material-icons">dashboard</span> Overview
+                </button>
+                <button class="nav-item" data-target="tab-history">
+                    <span class="material-icons">receipt_long</span> Donation History
+                </button>
+                <button class="nav-item" data-target="tab-recurring">
+                    <span class="material-icons">autorenew</span> Recurring Giving
+                </button>
+                <button class="nav-item" data-target="tab-impact">
+                    <span class="material-icons">public</span> Impact Updates
+                </button>
+                <button class="nav-item" data-target="tab-profile">
+                    <span class="material-icons">person</span> Profile Settings
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-btn" style="background: none; color: #94A3B8;">
+                    <span class="material-icons">home</span> Back to Home
+                </a>
+                <a href="login.html" class="logout-btn">
+                    <span class="material-icons">logout</span> Log Out
+                </a>
+            </div>
+        </aside>
+
+        <main class="dash-main">
+
+            <header class="dash-header">
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="material-icons">menu</span>
+                </button>
+                <div class="greeting">
+                    <h1>Welcome back, <span id="userName"></span> 👋</h1>
+                    <p>Here is your impact summary for this year.</p>
+                </div>
+                <div class="user-avatar">
+                    <div>
+                        <span class="material-icons">account_circle</span>
+                    </div>
+                    <div class="avatar-details">
+                        <div class="user-char" id="user-char"></div>
+                        <div class="user-overlay">
+                            <div class="user-mail" id="user-mail"></div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dash-content">
+
+                <div id="tab-overview" class="dash-tab active-tab">
+
+                    <div class="metric-grid">
+                        <div class="metric-card">
+                            <div class="metric-icon"><span class="material-icons">favorite</span></div>
+                            <div class="metric-data">
+                                <p>Lifetime Impact</p>
+                                <h3>$1,250.00</h3>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon"><span class="material-icons">diversity_1</span></div>
+                            <div class="metric-data">
+                                <p>Campaigns Supported</p>
+                                <h3>4</h3>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon"><span class="material-icons">calendar_month</span></div>
+                            <div class="metric-data">
+                                <p>Consecutive Months</p>
+                                <h3>8</h3>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon"><span class="material-icons">trending_up</span></div>
+                            <div class="metric-data">
+                                <p>Yearly Goal Progress</p>
+                                <div
+                                    style="background: #E2E8F0; height: 8px; border-radius: 4px; overflow: hidden; margin-top: 8px;">
+                                    <div
+                                        style="background: var(--brand-primary, #10B981); height: 100%; width: 72%; transition: width 0.3s ease;">
+                                    </div>
+                                </div>
+                                <h3>72%</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Recent Activity</h3>
+                            <a href="404page.html" class="btn-outline-sm">View All</a>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon green"><span class="material-icons">check_circle</span></div>
+                                <div class="activity-details">
+                                    <h4>Monthly Donation Processed</h4>
+                                    <p>Clean Water Fund - Kenya</p>
+                                </div>
+                                <div class="activity-amount">+$25.00</div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon blue"><span class="material-icons">campaign</span></div>
+                                <div class="activity-details">
+                                    <h4>Campaign Update Posted</h4>
+                                    <p>See the new well you helped build!</p>
+                                </div>
+                                <a href="404page.html" class="btn-outline-sm">Read Update</a>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon green"><span class="material-icons">card_giftcard</span></div>
+                                <div class="activity-details">
+                                    <h4>Donor Badge Unlocked</h4>
+                                    <p>🏆 8 consecutive months! You're a Sustaining Hero.</p>
+                                </div>
+                                <div class="activity-amount">+ Badge Earned</div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon orange"><span class="material-icons">mail</span></div>
+                                <div class="activity-details">
+                                    <h4>Thank You Note</h4>
+                                    <p>From Kenya Water Project team</p>
+                                </div>
+                                <a href="404page.html" class="btn-outline-sm">View Note</a>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon yellow"><span class="material-icons">schedule</span></div>
+                                <div class="activity-details">
+                                    <h4>Next Donation</h4>
+                                    <p>Clean Water Fund renewing in 2 days</p>
+                                </div>
+                                <div class="activity-amount">$25.00</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-history" class="dash-tab">
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Donation History</h3>
+                            <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+                                <a href="404page.html" class="btn-primary" style="white-space: nowrap;"><span
+                                        class="material-icons">download</span> 2025 Tax Receipt</a>
+                            </div>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="history-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Campaign</th>
+                                        <th>Amount</th>
+                                        <th>Status</th>
+                                        <th>Receipt</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Oct 12, 2025</td>
+                                        <td>Clean Water Fund - Kenya</td>
+                                        <td><strong>$25.00</strong></td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td><a href="404page.html" class="icon-btn"><span
+                                                    class="material-icons">file_download</span></a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sep 12, 2025</td>
+                                        <td>Clean Water Fund - Kenya</td>
+                                        <td><strong>$25.00</strong></td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td><a href="404page.html" class="icon-btn"><span
+                                                    class="material-icons">file_download</span></a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Aug 05, 2025</td>
+                                        <td>Emergency Flood Relief</td>
+                                        <td><strong>$100.00</strong></td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td><a href="404page.html" class="icon-btn"><span
+                                                    class="material-icons">file_download</span></a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Jul 20, 2025</td>
+                                        <td>Child Education Program</td>
+                                        <td><strong>$50.00</strong></td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td><a href="404page.html" class="icon-btn"><span
+                                                    class="material-icons">file_download</span></a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Jun 15, 2025</td>
+                                        <td>Health Clinic Mobile Unit</td>
+                                        <td><strong>$75.00</strong></td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td><a href="404page.html" class="icon-btn"><span
+                                                    class="material-icons">file_download</span></a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>May 10, 2025</td>
+                                        <td>Disaster Shelter Rebuild</td>
+                                        <td><strong>$200.00</strong></td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td><a href="404page.html" class="icon-btn"><span
+                                                    class="material-icons">file_download</span></a></td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="5" style="padding: 20px; text-align: center;">
+                                            <a href="404page.html" class="btn-primary" style="width: 200px;">Load More
+                                                History</a>
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-recurring" class="dash-tab">
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Active Subscriptions</h3>
+                            <a href="404page.html" class="btn-primary"><span class="material-icons">add</span> New
+                                Subscription</a>
+                        </div>
+                        <div class="subscription-grid">
+                            <div class="subscription-card"
+                                style="background: white; border-radius: 20px; padding: 24px; border: 1px solid #E2E8F0; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                                <div
+                                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+                                    <div>
+                                        <h4>Clean Water Fund - Kenya</h4>
+                                        <p style="color: #64748B; margin: 4px 0 0 0;">Monthly on the 12th</p>
+                                    </div>
+                                    <div class="status-badge success"
+                                        style="padding: 4px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 600;">
+                                        Active</div>
+                                </div>
+                                <div style="font-size: 1.5rem; font-weight: 700; color: #10B981; margin-bottom: 16px;">
+                                    $25 / month</div>
+                                <div style="display: flex; gap: 8px;">
+                                    <a href="404page.html" class="btn-outline-sm" style="flex: 1;">Edit Amount</a>
+                                    <a href="404page.html" class="btn-outline-sm"
+                                        style="background: rgba(239,68,68,0.1); color: #EF4444; border-color: #FECACA;">Pause</a>
+                                    <a href="404page.html" class="btn-text" style="color: #EF4444;">Cancel</a>
+                                </div>
+                                <div
+                                    style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #F1F5F9; font-size: 0.85rem; color: #94A3B8;">
+                                    Next: Nov 12, 2025
+                                </div>
+                            </div>
+                            <div class="subscription-card"
+                                style="background: white; border-radius: 20px; padding: 24px; border: 1px solid #E2E8F0; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                                <div
+                                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+                                    <div>
+                                        <h4>Child Education Initiative</h4>
+                                        <p style="color: #64748B; margin: 4px 0 0 0;">Bi-monthly on the 20th</p>
+                                    </div>
+                                    <div class="status-badge success"
+                                        style="padding: 4px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 600;">
+                                        Active</div>
+                                </div>
+                                <div style="font-size: 1.5rem; font-weight: 700; color: #10B981; margin-bottom: 16px;">
+                                    $50 / 2 months</div>
+                                <div style="display: flex; gap: 8px;">
+                                    <a href="404page.html" class="btn-outline-sm" style="flex: 1;">Edit Amount</a>
+                                    <a href="404page.html" class="btn-outline-sm"
+                                        style="background: rgba(239,68,68,0.1); color: #EF4444; border-color: #FECACA;">Pause</a>
+                                    <a href="404page.html" class="btn-text" style="color: #EF4444;">Cancel</a>
+                                </div>
+                                <div
+                                    style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #F1F5F9; font-size: 0.85rem; color: #94A3B8;">
+                                    Next: Dec 20, 2025
+                                </div>
+                            </div>
+                            <div class="subscription-card"
+                                style="background: white; border-radius: 20px; padding: 24px; border: 1px solid #E2E8F0; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                                <div
+                                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+                                    <div>
+                                        <h4>Mobile Health Clinic</h4>
+                                        <p style="color: #64748B; margin: 4px 0 0 0;">Monthly on the 15th</p>
+                                    </div>
+                                    <div class="status-badge success"
+                                        style="padding: 4px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 600;">
+                                        Active</div>
+                                </div>
+                                <div style="font-size: 1.5rem; font-weight: 700; color: #10B981; margin-bottom: 16px;">
+                                    $30 / month</div>
+                                <div style="display: flex; gap: 8px;">
+                                    <a href="404page.html" class="btn-outline-sm" style="flex: 1;">Edit Amount</a>
+                                    <a href="404page.html" class="btn-outline-sm"
+                                        style="background: rgba(239,68,68,0.1); color: #EF4444; border-color: #FECACA;">Pause</a>
+                                    <a href="404page.html" class="btn-text" style="color: #EF4444;">Cancel</a>
+                                </div>
+                                <div
+                                    style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #F1F5F9; font-size: 0.85rem; color: #94A3B8;">
+                                    Next: Nov 15, 2025
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-impact" class="dash-tab">
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Recent Impact Stories</h3>
+                            <a href="404page.html" class="btn-text">View All Updates</a>
+                        </div>
+                        <div class="impact-grid grid">
+                            <div class="impact-card"
+                                style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                                <div
+                                    style="height: 200px; background-image: url('assets/clean-water.webp'); background-size: cover; background-position: center;">
+                                </div>
+                                <div style="padding: 24px;">
+                                    <div style="color: #10B981; font-weight: 600; margin-bottom: 12px;">Clean Water
+                                        Project</div>
+                                    <h4>Your donations built 3 new wells!</h4>
+                                    <p style="color: #64748B; margin: 12px 0;">50 families now have access to clean
+                                        water. The community celebrated with a ceremony last week.</p>
+                                    <div style="display: flex; gap: 8px; align-items: center; margin-top: 16px;">
+                                        <div class="metric-icon"
+                                            style="width: 32px; height: 32px; background: rgba(16,185,129,0.1);"><span
+                                                class="material-icons" style="font-size: 18px;">group</span></div>
+                                        <div>
+                                            <div style="font-weight: 700; font-size: 1.1rem;">50</div>
+                                            <div style="font-size: 0.8rem; color: #94A3B8;">families served</div>
+                                        </div>
+                                    </div>
+                                    <a href="404page.html" class="btn-primary"
+                                        style="width: 100%; margin-top: 16px;">Read Full
+                                        Story</a>
+                                </div>
+                            </div>
+                            <div class="impact-card"
+                                style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                                <div
+                                    style="height: 200px; background-image: url('assets/child1.webp'); background-size: cover; background-position: center;">
+                                </div>
+                                <div style="padding: 24px;">
+                                    <div style="color: #10B981; font-weight: 600; margin-bottom: 12px;">Education
+                                        Program</div>
+                                    <h4>School supplies reached 120 children</h4>
+                                    <p style="color: #64748B; margin: 12px 0;">Thanks to your support, every child in
+                                        the program now has books, uniforms and school bags.</p>
+                                    <div style="display: flex; gap: 8px; align-items: center; margin-top: 16px;">
+                                        <div class="metric-icon"
+                                            style="width: 32px; height: 32px; background: rgba(16,185,129,0.1);"><span
+                                                class="material-icons" style="font-size: 18px;">school</span></div>
+                                        <div>
+                                            <div style="font-weight: 700; font-size: 1.1rem;">120</div>
+                                            <div style="font-size: 0.8rem; color: #94A3B8;">children helped</div>
+                                        </div>
+                                    </div>
+                                    <a href="404page.html" class="btn-primary"
+                                        style="width: 100%; margin-top: 16px;">Read Full
+                                        Story</a>
+                                </div>
+                            </div>
+                            <div class="impact-card"
+                                style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                                <div
+                                    style="height: 200px; background-image: url('assets/mobile clinic.webp'); background-size: cover; background-position: center;">
+                                </div>
+                                <div style="padding: 24px;">
+                                    <div style="color: #10B981; font-weight: 600; margin-bottom: 12px;">Health Clinic
+                                    </div>
+                                    <h4>Mobile clinic visited 8 villages</h4>
+                                    <p style="color: #64748B; margin: 12px 0;">300+ patients received checkups and
+                                        medicine. Vaccinations up 40% this quarter.</p>
+                                    <div style="display: flex; gap: 8px; align-items: center; margin-top: 16px;">
+                                        <div class="metric-icon"
+                                            style="width: 32px; height: 32px; background: rgba(16,185,129,0.1);"><span
+                                                class="material-icons" style="font-size: 18px;">local_hospital</span>
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 700; font-size: 1.1rem;">300+</div>
+                                            <div style="font-size: 0.8rem; color: #94A3B8;">patients treated</div>
+                                        </div>
+                                    </div>
+                                    <a href="404page.html" class="btn-primary"
+                                        style="width: 100%; margin-top: 16px;">Read Full
+                                        Story</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-profile" class="dash-tab">
+                    <div class="dash-panel">
+                        <div class="panel-header">
+                            <h3>Profile & Preferences</h3>
+                        </div>
+
+                        <div class="grid">
+                            <div>
+                                <h4 style="color: #0F172A; margin-bottom: 20px; font-size: 1.25rem;">Personal
+                                    Information</h4>
+                                <div style="display: flex; gap: 16px; margin-bottom: 24px;" class="col">
+                                    <div style="flex: 1;">
+                                        <label
+                                            style="display: block; color: #64748B; font-size: 0.9rem; margin-bottom: 8px;">Full
+                                            Name</label>
+                                        <input type="text" value="Sarah Johnson"
+                                            style="width: 100%; padding: 12px 16px; border: 1px solid #E2E8F0; border-radius: 12px; font-size: 1rem;">
+                                    </div>
+                                    <div style="flex: 1;">
+                                        <label
+                                            style="display: block; color: #64748B; font-size: 0.9rem; margin-bottom: 8px;">Email</label>
+                                        <input type="email" value="sarah.johnson@email.com"
+                                            style="width: 100%; padding: 12px 16px; border: 1px solid #E2E8F0; border-radius: 12px; font-size: 1rem;">
+                                    </div>
+                                </div>
+                                <div style="margin-bottom: 24px;">
+                                    <label
+                                        style="display: block; color: #64748B; font-size: 0.9rem; margin-bottom: 8px;">Phone
+                                        (optional)</label>
+                                    <input type="tel" placeholder="+1 (555) 123-4567"
+                                        style="width: 100%; padding: 12px 16px; border: 1px solid #E2E8F0; border-radius: 12px; font-size: 1rem;">
+                                </div>
+                            </div>
+
+                            <div>
+                                <h4 style="color: #0F172A; margin-bottom: 20px; font-size: 1.25rem;">Payment Methods
+                                </h4>
+                                <div style="margin-bottom: 16px;">
+                                    <div
+                                        style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: 16px; margin-bottom: 12px;">
+                                        <div style="display: flex; align-items: center; gap: 12px;" class="col">
+                                            <div
+                                                style="width: 48px; height: 32px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.8rem; font-weight: 600;">
+                                                VISA</div>
+                                            <div style="flex: 1;">
+                                                <div style="font-weight: 600;">**** **** **** 4242</div>
+                                                <div style="color: #94A3B8; font-size: 0.85rem;">Expires 12/28</div>
+                                            </div>
+                                            <div style="color: #10B981; font-weight: 600;">Default</div>
+                                        </div>
+                                    </div>
+                                    <a href="404page.html" class="btn-primary" style="width: 100%;">+ Add New Card</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid #F1F5F9;">
+                            <h4 style="color: #0F172A; margin-bottom: 20px; font-size: 1.25rem;">Notification
+                                Preferences</h4>
+                            <div
+                                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px;">
+                                <label
+                                    style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px; cursor: pointer;">
+                                    <input type="checkbox" checked style="width: 20px; height: 20px;">
+                                    <span>Monthly impact reports</span>
+                                </label>
+                                <label
+                                    style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px; cursor: pointer;">
+                                    <input type="checkbox" checked style="width: 20px; height: 20px;">
+                                    <span>Campaign updates</span>
+                                </label>
+                                <label
+                                    style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px; cursor: pointer;">
+                                    <input type="checkbox" style="width: 20px; height: 20px;">
+                                    <span>Donation receipts (daily)</span>
+                                </label>
+                                <label
+                                    style="display: flex; align-items: center; gap: 12px; padding: 16px; background: #F8FAFC; border-radius: 12px; cursor: pointer;">
+                                    <input type="checkbox" checked style="width: 20px; height: 20px;">
+                                    <span>Subscription reminders</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 40px; display: flex; gap: 16px; justify-content: flex-end;" class="col">
+                            <a href="404page.html" class="btn-outline-sm" style="min-width: 120px;">Cancel</a>
+                            <a href="404page.html" class="btn-primary" style="min-width: 120px;">Save Changes</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sessMail = sessionStorage.getItem("userMail") || "user@thestackly.com"
+            document.getElementById("user-mail").textContent = sessMail;
+            document.getElementById("user-char").textContent = sessMail[0];
+            function getNameFromEmail(email) {
+                let namePart = email.split("@")[0];
+                namePart = namePart.replace(/[0-9]/g, "");
+                namePart = namePart.replace(/[._]/g, " ");
+                return namePart.replace(/\b\w/g, c => c.toUpperCase());
+            }
+            const name = getNameFromEmail(sessMail);
+            document.getElementById("userName").textContent = name;
+            const navItems = document.querySelectorAll('.nav-item');
+            const dashTabs = document.querySelectorAll('.dash-tab');
+
+            navItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    navItems.forEach(btn => btn.classList.remove('active'));
+                    dashTabs.forEach(tab => tab.classList.remove('active-tab'));
+
+                    item.classList.add('active');
+
+                    const targetId = item.getAttribute('data-target');
+                    document.getElementById(targetId).classList.add('active-tab');
+
+                    if (window.innerWidth <= 992) {
+                        sidebar.classList.remove('mobile-active');
+                    }
+                });
+            });
+
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const sidebar = document.getElementById('sidebar');
+
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    sidebar.classList.toggle('mobile-active');
+                });
+            }
+
+             document.addEventListener('click', (event) => {
+                const isClickInsideSidebar = sidebar.contains(event.target);
+                const isClickOnMenuBtn = mobileMenuBtn.contains(event.target);
+
+                if (!isClickInsideSidebar && !isClickOnMenuBtn && sidebar.classList.contains('mobile-active')) {
+                    sidebar.classList.remove('mobile-active');
+                }
+            });
+
+        });
+    </script>
+</body>
+
+</html>

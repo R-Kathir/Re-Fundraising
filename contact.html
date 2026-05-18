@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Fundraising</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="shared.css">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header id="header" class="reveal-section">
+        <div class="header-cls">
+            <a href="index.html" class="head-logo">
+                <img src="./assets/Stackly-logo-green.webp" alt="Logo" class="logo reveal-image1">
+            </a>
+            <nav class="nav-items" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="causes.html">Causes</a>
+                <a href="contact.html" class="nav-active">Contact</a>
+                <div class="close-btn material-icons" id="closeMenu">close</div>
+                <div class="mob-view">
+                    <a href="login.html" class="btn btn-icon">Login</a>
+                </div>
+            </nav>
+            <div class="nav-actions">
+                <a href="login.html" class="btn-icon">Login <span class="material-icons">login</span></a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="material-icons">menu</span>
+            </div>
+        </div>
+    </header>
+    <section class="sub-hero">
+        <div class="sub-hero-img">
+            <img src="./assets/sub-hero.webp" alt="Children" loading="lazy">
+        </div>
+        <div class="sub-hero-container floater" data-speed="0.7">
+            <div class="hero-title">
+                <span class="material-icons">volunteer_activism</span>
+                <div class="sub-hero-head">React out Us!</div>
+            </div>
+            <div class="hero-breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="material-icons">double_arrow</span>
+                <p>Contact</p>
+            </div>
+        </div>
+    </section>
+    <section class="contact-container">
+        <div class="section-header">
+            <h1 data-aos="fade-up" data-aos-delay="100" class="sec-head">Get in Touch With Us</h1>
+        </div>
+        <div class="container contact-layout">
+
+            <div class="contact-info1">
+                <div class="contact-img floater">
+                    <img src="./assets/contact.webp" alt="Contact Person" loading="lazy">
+                </div>
+                <div class="contact-content">
+                    <h1>Contact US</h1>
+                    <p>We value your time and are committed to providing quick and reliable assistance. Please use the
+                        form
+                        below to share your queries or feedback, and one of our support members will respond within 24
+                        hours.
+                    </p>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="full-name" data-aos="fade" data-aos-delay="200">Full Name</label>
+                        <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required
+                            data-aos="fade" data-aos-delay="300">
+                        <div class="error-message">Please enter your name.</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email-address" data-aos="fade" data-aos-delay="300">Email Address</label>
+                        <input type="email" id="email-address" name="email-address" placeholder="you@example.com"
+                            required data-aos="fade" data-aos-delay="400">
+                        <div class="error-message">Please enter a valid email address.</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="inquiry-type" data-aos="fade" data-aos-delay="500">Subject / Inquiry Type</label>
+                        <select id="inquiry-type" name="inquiry-type" required data-aos="fade" data-aos-delay="600">
+                            <option value="" disabled selected>Select an inquiry type</option>
+                            <option value="General Question">General Question</option>
+                            <option value="Technical Support">Technical Support</option>
+                            <option value="Partnership">Partnership</option>
+                            <option value="Donation Help">Donation Help</option>
+                        </select>
+                        <div class="error-message">Please select a subject.</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-aos="fade" data-aos-delay="700">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required
+                            data-aos="fade" data-aos-delay="800"></textarea>
+                        <div class="error-message">Please enter your message.</div>
+                    </div>
+                    <button type="submit" class="btn-submit" data-aos="fade" data-aos-delay="600">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <div class="success-modal-overlay hidden" id="success-modal">
+        <div class="success-modal-content">
+            <div class="success-modal-body">
+                <div class="success-icon"><i class="fas fa-paper-plane"></i></div>
+                <h2>Message Sent!</h2>
+                <p>Thank you for reaching out. Our team has received your message and will get back to you as soon as
+                    possible.</p>
+                <button class="btn-primary" id="close-modal-btn">Okay</button>
+            </div>
+        </div>
+    </div>
+    <section class="contact-info ">
+        <div class="section-header">
+            <h1 class="sec-head">Contact Information</h1>
+        </div>
+        <div class="contact-info-grid container">
+            <div class="info-card" data-aos="fade-up" data-aos-delay="100">
+                <i class="fa-solid fa-envelope" class="card-icon"></i>
+                <h3>Email Us</h3>
+                <p>Get in touch with our team for any inquiries.</p>
+                <a href="404page.html" class="floater">info@thestackly.com</a>
+            </div>
+            <div class="info-card" data-aos="fade-up" data-aos-delay="200">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <h3>Our Location</h3>
+                <p>MMR Complex, Periyakollappatty, Salem, Tamil Nadu</p>
+                <a href="404page.html" class="floater">View
+                    on Map</a>
+            </div>
+            <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+                <i class="fa-solid fa-phone"></i>
+                <h3>Call Us</h3>
+                <p>Speak with our support team directly.</p>
+                <a href="404page.html" class="floater">+91 98765 43210</a>
+            </div>
+            <div class="info-card info-loc" data-aos="fade-up" data-aos-delay="400">
+                <h3>Visit Our Office</h3>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3601.9146089562823!2d78.1739798!3d11.682956599999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babefef7fd970bb%3A0xe11aef1a71994f9!2sStackly!5e1!3m2!1sen!2sin!4v1758873757802!5m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="info-card" data-aos="fade-up" data-aos-delay="500">
+                <i class="fa-solid fa-hashtag"></i>
+                <h3>Follow Us</h3>
+                <p>Connect with us on our social media channels.</p>
+                <div class="social-links1 floater">
+                    <a href="404page.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="404page.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="404page.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="404page.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="blog">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin-bottom: 40px;">
+                <div class="sec-italic">---- News & Articles ----</div>
+                <h1 class="sec-head">Recent News & Updates</h1>
+            </div>
+
+            <div class="blog-container reveal-section">
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <img src="./assets/blog1.webp" alt="Education News" loading="lazy" class="reveal-image1">
+                    </div>
+                    <div class="blog-content floater" data-speed="0.3">
+                        <div class="blog-head">
+                            <div class="blog-box">Education</div>
+                            <div class="blog-date">March 12, 2026</div>
+                            <div class="blog-user">By Admin</div>
+                        </div>
+                        <h3>New scholarship program launched for rural students</h3>
+                        <a href="404page.html" class="btn-icon">Read More <span
+                                class="material-icons">arrow_forward</span></a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <img src="./assets/clean-water.webp" alt="Water Project" loading="lazy" class="reveal-image1">
+                    </div>
+                    <div class="blog-content floater" data-speed="0.3">
+                        <div class="blog-head">
+                            <div class="blog-box">Field Report</div>
+                            <div class="blog-date">March 08, 2026</div>
+                            <div class="blog-user">By Sarah J.</div>
+                        </div>
+                        <h3>Clean water well successfully installed in Kenya</h3>
+                        <a href="404page.html" class="btn-icon">Read More <span
+                                class="material-icons">arrow_forward</span></a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <img src="./assets/health1.webp" alt="Health Clinic" loading="lazy" class="reveal-image1">
+                    </div>
+                    <div class="blog-content floater" data-speed="0.3">
+                        <div class="blog-head">
+                            <div class="blog-box">Urgent Need</div>
+                            <div class="blog-date">March 01, 2026</div>
+                            <div class="blog-user">By Admin</div>
+                        </div>
+                        <h3>Emergency mobile clinic requires immediate medical supplies</h3>
+                        <a href="404page.html" class="btn-icon">Read More <span
+                                class="material-icons">arrow_forward</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faq-section">
+        <div class="container">
+
+            <div class="faq-layout reveal-section">
+                <div class="faq-image-wrapper floater">
+                    <img src="./assets/faq.webp" alt="Volunteers answering questions" loading="lazy"
+                        class="reveal-image">
+
+                    <div class="floating-badge floater" data-speed="1">
+                        <span class="material-icons">volunteer_activism</span>
+                        <div>
+                            <strong>100%</strong>
+                            <p>Transparency</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-content">
+                    <div class="sec-italic">---- Got Questions? ----</div>
+                    <h1 class="sec-head">Frequently Asked Questions</h1>
+                    <p class="faq-subtitle">Everything you need to know about how your donations make an impact.</p>
+
+                    <div class="accordion">
+                        <div class="faq-item active">
+                            <button class="faq-question">
+                                Where exactly does my money go?
+                                <span class="material-icons icon-toggle">add</span>
+                            </button>
+                            <div class="faq-answer-wrapper">
+                                <div class="faq-answer">
+                                    <p>85% of all donations go directly to funding our on-the-ground programs. The
+                                        remaining 15% covers essential administrative costs and fundraising expenses to
+                                        keep our mission running sustainably.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Are my donations tax-deductible?
+                                <span class="material-icons icon-toggle">add</span>
+                            </button>
+                            <div class="faq-answer-wrapper">
+                                <div class="faq-answer">
+                                    <p>Yes! We are a registered 501(c)(3) nonprofit organization. You will automatically
+                                        receive a tax receipt via email immediately after your donation is processed.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Can I cancel my monthly donation?
+                                <span class="material-icons icon-toggle">add</span>
+                            </button>
+                            <div class="faq-answer-wrapper">
+                                <div class="faq-answer">
+                                    <p>Absolutely. You have full control over your giving. You can pause, adjust, or
+                                        cancel your monthly recurring donation at any time through your donor dashboard.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                How do I volunteer instead of donating?
+                                <span class="material-icons icon-toggle">add</span>
+                            </button>
+                            <div class="faq-answer-wrapper">
+                                <div class="faq-answer">
+                                    <p>We love our volunteers! Visit our <a href="404page.html">Volunteer Page</a> to
+                                        see local
+                                        opportunities, or sign up for our digital ambassador program to help spread
+                                        awareness online.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content floater">
+                <h2>Ready to Change Lives?</h2>
+                <p>Join thousands of monthly donors and volunteers who are making a real, measurable impact every single
+                    day. Your journey starts here.</p>
+                <div class="cta-actions">
+                    <a href="404page.html" class="btn-primary">Make a Donation</a>
+                    <a href="404page.html" class="btn-outline-light">Become a Volunteer</a>
+                </div>
+            </div>
+
+            <div class="cta-glow"></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid reveal-section floater" data-speed="1">
+
+                <div class="footer-col brand-col">
+                    <div class="footer-logo">
+                        <img src="./assets/Stackly-logo-green.webp" alt="Logo" class="logo reveal-image1">
+                    </div>
+                    <p>Empowering communities, rescuing vulnerability, and building sustainable futures across the
+                        globe.</p>
+                    <div class="social-links">
+                        <a href="404page.html" aria-label="Facebook"><span class="material-icons">facebook</span></a>
+                        <a href="404page.html" aria-label="Twitter"><span class="material-icons">flutter_dash</span></a>
+                        <a href="404page.html" aria-label="Instagram"><span
+                                class="material-icons">photo_camera</span></a>
+                        <a href="404page.html" aria-label="LinkedIn"><span class="material-icons">work</span></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <nav class="footer-nav">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="causes.html">Causes</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <nav class="footer-nav">
+                        <a href="404page.html">Active Campaigns</a>
+                        <a href="404page.html">Our Story</a>
+                        <a href="404page.html">Impact Reports</a>
+                        <a href="404page.html">Volunteer</a>
+                    </nav>
+                </div>
+                <div class="footer-col newsletter-col">
+                    <h3>Stay Updated</h3>
+                    <p>Get stories of hope and impact delivered straight to your inbox.</p>
+
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" id="newsletterEmail" placeholder="Email address">
+                        <button type="submit" aria-label="Subscribe">
+                            <span class="material-icons">send</span>
+                        </button>
+                    </form>
+
+                    <div id="newsletterMessage" class="form-message"></div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly. All rights reserved.</p>
+                <div class="footer-badges">
+                    <span class="trust-badge"><span class="material-icons">verified_user</span> Secure SSL</span>
+                    <span class="trust-badge"><span class="material-icons">receipt_long</span> Tax Deductible</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contact-form');
+            const successModal = document.getElementById('success-modal');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+
+            const showError = (input, message) => {
+                const formGroup = input.parentElement;
+                formGroup.classList.add('has-error');
+                input.classList.add('is-invalid');
+                const errorElement = formGroup.querySelector('.error-message');
+                errorElement.textContent = message;
+            };
+
+            const clearError = (input) => {
+                const formGroup = input.parentElement;
+                formGroup.classList.remove('has-error');
+                input.classList.remove('is-invalid');
+            };
+
+            form.querySelectorAll('input, select, textarea').forEach(input => {
+                input.addEventListener('input', () => {
+                    if (input.checkValidity()) {
+                        clearError(input);
+                    }
+                });
+            });
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                let isValid = true;
+
+                form.querySelectorAll('.has-error').forEach(group => group.classList.remove('has-error'));
+                form.querySelectorAll('.is-invalid').forEach(input => input.classList.remove('is-invalid'));
+
+                const fields = form.querySelectorAll('[required]');
+                fields.forEach(field => {
+                    if (!field.value.trim()) {
+                        showError(field, 'This field is required.');
+                        isValid = false;
+                    } else if (field.type === 'email' && !/^\S+@\S+\.\S+$/.test(field.value)) {
+                        showError(field, 'Please enter a valid email address.');
+                        isValid = false;
+                    } else {
+                        clearError(field);
+                    }
+                });
+
+                if (isValid) {
+                    window.location.href = '404page.html'
+                }
+            });
+
+            closeModalBtn.addEventListener('click', () => {
+                successModal.classList.add('hidden');
+                form.reset();
+            });
+        });
+
+    </script>
+</body>
+
+</html>

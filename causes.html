@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Causes - Fundraising</title>
+    <link rel="stylesheet" href="causes.css">
+    <link rel="stylesheet" href="shared.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header id="header" class="reveal-section">
+        <div class="header-cls">
+            <a href="index.html" class="head-logo">
+                <img src="./assets/Stackly-logo-green.webp" alt="Logo" class="logo reveal-image1">
+            </a>
+            <nav class="nav-items" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="causes.html" class="nav-active">Causes</a>
+                <a href="contact.html">Contact</a>
+                <div class="close-btn material-icons" id="closeMenu">close</div>
+                <div class="mob-view">
+                    <a href="login.html" class="btn btn-icon">Login</a>
+                </div>
+            </nav>
+            <div class="nav-actions">
+                <a href="login.html" class="btn-icon">Login <span class="material-icons">login</span></a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="material-icons">menu</span>
+            </div>
+        </div>
+    </header>
+    <section class="sub-hero">
+        <div class="sub-hero-img">
+            <img src="./assets/sub-hero.webp" alt="Children" loading="lazy">
+        </div>
+        <div class="sub-hero-container floater" data-speed="0.7">
+            <div class="hero-title">
+                <span class="material-icons">volunteer_activism</span>
+                <div class="sub-hero-head">Find a Cause You Care About</div>
+            </div>
+            <div class="hero-breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="material-icons">double_arrow</span>
+                <p>Causes</p>
+            </div>
+        </div>
+    </section>
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+
+                <div class="search-box">
+                    <span class="material-icons">search</span>
+                    <input type="text" placeholder="Search campaigns...">
+                </div>
+
+                <div class="filter-options">
+                    <div class="custom-select">
+                        <select aria-label="Category Filter">
+                            <option value="all">All Categories</option>
+                            <option value="water">Clean Water</option>
+                            <option value="education">Education</option>
+                            <option value="disaster">Disaster Relief</option>
+                            <option value="medical">Medical</option>
+                        </select>
+                        <span class="material-icons dropdown-icon">expand_more</span>
+                    </div>
+
+                    <div class="custom-select">
+                        <select aria-label="Location Filter">
+                            <option value="all">Any Region</option>
+                            <option value="india">India</option>
+                            <option value="africa">Africa</option>
+                            <option value="global">Global</option>
+                        </select>
+                        <span class="material-icons dropdown-icon">expand_more</span>
+                    </div>
+
+                    <label class="urgent-toggle">
+                        <span class="toggle-label">Urgent Need</span>
+                        <input type="checkbox">
+                        <div class="toggle-slider"></div>
+                    </label>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="campaigns-section">
+        <div class="container">
+
+            <div class="campaign-grid" id="campaignGrid">
+
+                <div class="campaign-card" data-category="water" data-location="africa" data-urgent="false">
+                    <div class="campaign-img">
+                        <img src="./assets/clean-water.webp" alt="Clean Water" loading="lazy">
+                        <div class="category-badge">Clean Water</div>
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Solar-Powered Well in Kenya</h3>
+                        <p class="campaign-pitch">Provide 500+ families with sustainable, lifetime access to clean and
+                            safe drinking water.</p>
+                        <div class="progress-container">
+                            <div class="progress-stats">
+                                <span class="raised-amount"><strong>$42,500</strong> raised</span>
+                                <span class="percentage">85%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 85%;"></div>
+                            </div>
+                            <div class="goal-amount">Goal: $50,000</div>
+                        </div>
+                        <a href="404page.html" class="btn-primary full-width">Donate Now</a>
+                    </div>
+                </div>
+
+                <div class="campaign-card urgent-card" data-category="disaster" data-location="india"
+                    data-urgent="true">
+                    <div class="campaign-img">
+                        <img src="./assets/disaster1.webp" alt="Disaster Relief" loading="lazy">
+                        <div class="category-badge urgent-badge"><span class="material-icons">warning</span> Urgent
+                        </div>
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Emergency Flood Relief in Assam</h3>
+                        <p class="campaign-pitch">Immediate deployment of emergency tents, medical kits, and hot meals
+                            for displaced families.</p>
+                        <div class="progress-container">
+                            <div class="progress-stats">
+                                <span class="raised-amount"><strong>$12,000</strong> raised</span>
+                                <span class="percentage">40%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 40%;"></div>
+                            </div>
+                            <div class="goal-amount">Goal: $30,000</div>
+                        </div>
+                        <a href="404page.html" class="btn-primary full-width">Donate Now</a>
+                    </div>
+                </div>
+
+                <div class="campaign-card" data-category="education" data-location="global" data-urgent="false">
+                    <div class="campaign-img">
+                        <img src="./assets/Empowering_Youth.webp" alt="Education" loading="lazy">
+                        <div class="category-badge">Education</div>
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Tech Kits for Remote Learners</h3>
+                        <p class="campaign-pitch">Fund laptops and satellite internet access to bridge the digital
+                            divide for rural students globally.</p>
+                        <div class="progress-container">
+                            <div class="progress-stats">
+                                <span class="raised-amount"><strong>$19,500</strong> raised</span>
+                                <span class="percentage">97%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 97%;"></div>
+                            </div>
+                            <div class="goal-amount">Goal: $20,000</div>
+                        </div>
+                        <a href="404page.html" class="btn-primary full-width">Donate Now</a>
+                    </div>
+                </div>
+
+                <div class="campaign-card urgent-card" data-category="medical" data-location="india" data-urgent="true">
+                    <div class="campaign-img">
+                        <img src="./assets/mobile clinic.webp" alt="Medical" loading="lazy">
+                        <div class="category-badge urgent-badge"><span class="material-icons">warning</span> Urgent
+                        </div>
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Mobile Clinic for Rural Villages</h3>
+                        <p class="campaign-pitch">Deploying a fully-equipped medical van to provide free checkups and
+                            vaccines to isolated areas.</p>
+                        <div class="progress-container">
+                            <div class="progress-stats">
+                                <span class="raised-amount"><strong>$5,000</strong> raised</span>
+                                <span class="percentage">10%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 10%;"></div>
+                            </div>
+                            <div class="goal-amount">Goal: $50,000</div>
+                        </div>
+                        <a href="404page.html" class="btn-primary full-width">Donate Now</a>
+                    </div>
+                </div>
+
+                <div class="campaign-card" data-category="education" data-location="india" data-urgent="false">
+                    <div class="campaign-img">
+                        <img src="./assets/re-build.webp" alt="Education" loading="lazy">
+                        <div class="category-badge">Education</div>
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Rebuilding the Hope School</h3>
+                        <p class="campaign-pitch">Constructing 5 new classrooms and a library for a primary school
+                            damaged by recent storms.</p>
+                        <div class="progress-container">
+                            <div class="progress-stats">
+                                <span class="raised-amount"><strong>$22,000</strong> raised</span>
+                                <span class="percentage">55%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 55%;"></div>
+                            </div>
+                            <div class="goal-amount">Goal: $40,000</div>
+                        </div>
+                        <a href="404page.html" class="btn-primary full-width">Donate Now</a>
+                    </div>
+                </div>
+
+                <div class="campaign-card" data-category="water" data-location="india" data-urgent="false">
+                    <div class="campaign-img">
+                        <img src="./assets/water-purification-.webp" alt="Clean Water" loading="lazy">
+                        <div class="category-badge">Clean Water</div>
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Village Water Purification Plant</h3>
+                        <p class="campaign-pitch">Installing a high-capacity RO plant to eradicate waterborne diseases
+                            in a community of 2,000.</p>
+                        <div class="progress-container">
+                            <div class="progress-stats">
+                                <span class="raised-amount"><strong>$8,000</strong> raised</span>
+                                <span class="percentage">32%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 32%;"></div>
+                            </div>
+                            <div class="goal-amount">Goal: $25,000</div>
+                        </div>
+                        <a href="404page.html" class="btn-primary full-width">Donate Now</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="noResults" class="no-results-msg" style="display: none;">
+                <span class="material-icons"
+                    style="font-size: 48px; color: var(--text-muted); margin-bottom: 10px;">search_off</span>
+                <h3>No campaigns found</h3>
+                <p style="color: var(--text-secondary);">Try adjusting your filters or searching for something else.</p>
+            </div>
+
+        </div>
+    </section>
+    <section class="we-help">
+        <div class="container">
+            <div class="section-header">
+                <div class="sec-italic">
+                    ---- Ways We Help ----
+                </div>
+                <h1 class="sec-head">We're a charitable group that improves lives</h1>
+            </div>
+
+            <div class="we-help-container reveal-section">
+                <div class="we-help-card">
+                    <div class="help-img">
+                        <img src="./assets/child1.webp" alt="Child Assistance" loading="lazy" class="reveal-image">
+                        <div class="help-overlay floater" data-speed="1">
+                            <span class="material-icons">child_care</span>
+                        </div>
+                    </div>
+                    <h2>Child Education & Care</h2>
+                    <p>Providing essential education, nutrition, and safe environments for children to thrive.</p>
+                </div>
+
+                <div class="we-help-card">
+                    <div class="help-img">
+                        <img src="./assets/animal1.webp" alt="Animal Rescue" loading="lazy" class="reveal-image">
+                        <div class="help-overlay floater" data-speed="1">
+                            <span class="material-icons">pets</span>
+                        </div>
+                    </div>
+                    <h2>Animal Rescue</h2>
+                    <p>Rescuing vulnerable animals, providing urgent medical care, and finding them safe homes.</p>
+                </div>
+
+                <div class="we-help-card">
+                    <div class="help-img">
+                        <img src="./assets/disaster1.webp" alt="Disaster Relief" loading="lazy" class="reveal-image">
+                        <div class="help-overlay floater" data-speed="1">
+                            <span class="material-icons">support</span>
+                        </div>
+                    </div>
+                    <h2>Disaster Relief</h2>
+                    <p>Delivering rapid emergency response, clean water, and shelter to communities in crisis.</p>
+                </div>
+
+                <div class="we-help-card">
+                    <div class="help-img">
+                        <img src="./assets/health1.webp" alt="Medical Health Care" loading="lazy" class="reveal-image">
+                        <div class="help-overlay floater" data-speed="1">
+                            <span class="material-icons">medical_services</span>
+                        </div>
+                    </div>
+                    <h2>Medical & Healthcare</h2>
+                    <p>Ensuring global access to critical medical supplies, treatments, and preventative care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin-bottom: 40px;">
+                <div class="sec-italic">---- Voices of Hope ----</div>
+                <h1 class="sec-head">What Our Supporters Say</h1>
+            </div>
+
+            <div class="testimonial-carousel-window">
+
+                <div class="testimonial-container" id="testimonialTrack">
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span>
+                        </div>
+                        <div class="testimonial-content">
+                            "Seeing the direct impact of my monthly donation has been incredibly rewarding. Knowing that
+                            my contribution provided clean water to an entire village is a feeling I can't describe."
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-user">
+                                <img src="./assets/review1.webp" alt="David M." loading="lazy">
+                                <div class="user-desc">
+                                    <h3>David M.</h3>
+                                    <p>Monthly Donor</p>
+                                </div>
+                            </div>
+                            <span class="material-icons quote-icon floater" data-speed="0.7">format_quote</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span>
+                        </div>
+                        <div class="testimonial-content">
+                            "I volunteered on the ground for the disaster relief team. The organization's efficiency and
+                            genuine care for the affected families made me proud to be part of this mission."
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-user">
+                                <img src="./assets/review2.webp" alt="Sarah J." loading="lazy">
+                                <div class="user-desc">
+                                    <h3>Sarah J.</h3>
+                                    <p>Field Volunteer</p>
+                                </div>
+                            </div>
+                            <span class="material-icons quote-icon floater" data-speed="0.7">format_quote</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span>
+                        </div>
+                        <div class="testimonial-content">
+                            "Transparency is vital when giving to charity. I love receiving the monthly field reports
+                            showing exactly where the funds went and the smiles they brought."
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-user">
+                                <img src="./assets/review3.webp" alt="Marcus T." loading="lazy">
+                                <div class="user-desc">
+                                    <h3>Marcus T.</h3>
+                                    <p>Corporate Partner</p>
+                                </div>
+                            </div>
+                            <span class="material-icons quote-icon floater" data-speed="0.7">format_quote</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span>
+                        </div>
+                        <div class="testimonial-content">
+                            "The scholarship program changed my daughter's life. We were struggling, and your community
+                            stepped in to ensure she didn't lose her chance at an education. Thank you forever."
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-user">
+                                <img src="./assets/review4.webp" alt="Elena R." loading="lazy">
+                                <div class="user-desc">
+                                    <h3>Elena R.</h3>
+                                    <p>Beneficiary Family</p>
+                                </div>
+                            </div>
+                            <span class="material-icons quote-icon floater" data-speed="0.7">format_quote</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span>
+                        </div>
+                        <div class="testimonial-content">
+                            "Seeing the direct impact of my monthly donation has been incredibly rewarding. Knowing that
+                            my contribution provided clean water to an entire village is a feeling I can't describe."
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-user">
+                                <img src="./assets/review1.webp" alt="David M." loading="lazy">
+                                <div class="user-desc">
+                                    <h3>David M.</h3>
+                                    <p>Monthly Donor</p>
+                                </div>
+                            </div>
+                            <span class="material-icons quote-icon floater" data-speed="0.7">format_quote</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span>
+                        </div>
+                        <div class="testimonial-content">
+                            "I volunteered on the ground for the disaster relief team. The organization's efficiency and
+                            genuine care for the affected families made me proud to be part of this mission."
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-user">
+                                <img src="./assets/review2.webp" alt="Sarah J." loading="lazy">
+                                <div class="user-desc">
+                                    <h3>Sarah J.</h3>
+                                    <p>Field Volunteer</p>
+                                </div>
+                            </div>
+                            <span class="material-icons quote-icon floater" data-speed="0.7">format_quote</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span>
+                        </div>
+                        <div class="testimonial-content">
+                            "Transparency is vital when giving to charity. I love receiving the monthly field reports
+                            showing exactly where the funds went and the smiles they brought."
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-user">
+                                <img src="./assets/review3.webp" alt="Marcus T." loading="lazy">
+                                <div class="user-desc">
+                                    <h3>Marcus T.</h3>
+                                    <p>Corporate Partner</p>
+                                </div>
+                            </div>
+                            <span class="material-icons quote-icon floater" data-speed="0.7">format_quote</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span><span class="material-icons">star</span><span
+                                class="material-icons">star</span>
+                        </div>
+                        <div class="testimonial-content">
+                            "The scholarship program changed my daughter's life. We were struggling, and your community
+                            stepped in to ensure she didn't lose her chance at an education. Thank you forever."
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-user">
+                                <img src="./assets/review4.webp" alt="Elena R." loading="lazy">
+                                <div class="user-desc">
+                                    <h3>Elena R.</h3>
+                                    <p>Beneficiary Family</p>
+                                </div>
+                            </div>
+                            <span class="material-icons quote-icon floater" data-speed="0.7">format_quote</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="start-campaign-cta">
+        <div class="container">
+            <div class="cta-container1">
+                <div class="cta-content">
+                    <h1 class="sec-head">Ready to Make a Difference?</h1>
+                    <p class="animate-item">Your idea has the power to change lives. Launch your campaign in minutes and
+                        start building a community around your cause. We provide the tools, you bring the passion.</p>
+
+                    <ul class="benefits-list">
+                        <li class="animate-item"><i class="fas fa-rocket"></i> <strong>Launch in Minutes:</strong> Our
+                            simple setup gets you started fast.</li>
+                        <li class="animate-item"><i class="fas fa-globe-asia"></i> <strong>Reach a Global
+                                Audience:</strong>
+                            Connect with supporters from all over the world.</li>
+                        <li class="animate-item"><i class="fas fa-tools"></i> <strong>Powerful Tools:</strong> Manage
+                            and
+                            track your progress with ease.</li>
+                    </ul>
+                    <a href="404page.html" class="btn-icon animate-item">Start Your Campaign Now <span
+                            class="material-icons">arrow_forward</span></a>
+                    <p class="social-proof animate-item">Trusted by over 10,000 campaigners in India</p>
+                </div>
+                <div class="cta-image-wrapper animate-item floater">
+                    <img src="./assets/cta-causes.webp" alt="A group of diverse people collaborating and celebrating">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faq-section">
+        <div class="container">
+
+            <div class="faq-layout reveal-section">
+                <div class="faq-image-wrapper floater" data-speed="1">
+                    <img src="./assets/faq.webp" alt="Volunteers answering questions" loading="lazy"
+                        class="reveal-image">
+
+                    <div class="floating-badge floater" data-speed="1">
+                        <span class="material-icons">volunteer_activism</span>
+                        <div>
+                            <strong>100%</strong>
+                            <p>Transparency</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-content">
+                    <div class="sec-italic">---- Got Questions? ----</div>
+                    <h1 class="sec-head">Frequently Asked Questions</h1>
+                    <p class="faq-subtitle">Everything you need to know about how your donations make an impact.</p>
+
+                    <div class="accordion">
+                        <div class="faq-item active">
+                            <button class="faq-question">
+                                Where exactly does my money go?
+                                <span class="material-icons icon-toggle">add</span>
+                            </button>
+                            <div class="faq-answer-wrapper">
+                                <div class="faq-answer">
+                                    <p>85% of all donations go directly to funding our on-the-ground programs. The
+                                        remaining 15% covers essential administrative costs and fundraising expenses to
+                                        keep our mission running sustainably.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Are my donations tax-deductible?
+                                <span class="material-icons icon-toggle">add</span>
+                            </button>
+                            <div class="faq-answer-wrapper">
+                                <div class="faq-answer">
+                                    <p>Yes! We are a registered 501(c)(3) nonprofit organization. You will automatically
+                                        receive a tax receipt via email immediately after your donation is processed.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Can I cancel my monthly donation?
+                                <span class="material-icons icon-toggle">add</span>
+                            </button>
+                            <div class="faq-answer-wrapper">
+                                <div class="faq-answer">
+                                    <p>Absolutely. You have full control over your giving. You can pause, adjust, or
+                                        cancel your monthly recurring donation at any time through your donor dashboard.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                How do I volunteer instead of donating?
+                                <span class="material-icons icon-toggle">add</span>
+                            </button>
+                            <div class="faq-answer-wrapper">
+                                <div class="faq-answer">
+                                    <p>We love our volunteers! Visit our <a href="404page.html">Volunteer Page</a> to
+                                        see local
+                                        opportunities, or sign up for our digital ambassador program to help spread
+                                        awareness online.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content floater">
+                <h1 class="sec-head">Ready to Change Lives?</h1>
+                <p>Join thousands of monthly donors and volunteers who are making a real, measurable impact every single
+                    day. Your journey starts here.</p>
+                <div class="cta-actions">
+                    <a href="404page.html" class="btn-primary">Make a Donation</a>
+                    <a href="404page.html" class="btn-outline-light">Become a Volunteer</a>
+                </div>
+            </div>
+
+            <div class="cta-glow"></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid reveal-section floater" data-speed="1">
+
+                <div class="footer-col brand-col">
+                    <div class="footer-logo">
+                        <img src="./assets/Stackly-logo-green.webp" alt="Logo" class="logo reveal-image1">
+                    </div>
+                    <p>Empowering communities, rescuing vulnerability, and building sustainable futures across the
+                        globe.</p>
+                    <div class="social-links">
+                        <a href="404page.html" aria-label="Facebook"><span class="material-icons">facebook</span></a>
+                        <a href="404page.html" aria-label="Twitter"><span class="material-icons">flutter_dash</span></a>
+                        <a href="404page.html" aria-label="Instagram"><span
+                                class="material-icons">photo_camera</span></a>
+                        <a href="404page.html" aria-label="LinkedIn"><span class="material-icons">work</span></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <nav class="footer-nav">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="causes.html">Causes</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <nav class="footer-nav">
+                        <a href="404page.html">Active Campaigns</a>
+                        <a href="404page.html">Our Story</a>
+                        <a href="404page.html">Impact Reports</a>
+                        <a href="404page.html">Volunteer</a>
+                    </nav>
+                </div>
+                <div class="footer-col newsletter-col">
+                    <h3>Stay Updated</h3>
+                    <p>Get stories of hope and impact delivered straight to your inbox.</p>
+
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" id="newsletterEmail" placeholder="Email address">
+                        <button type="submit" aria-label="Subscribe">
+                            <span class="material-icons">send</span>
+                        </button>
+                    </form>
+
+                    <div id="newsletterMessage" class="form-message"></div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly. All rights reserved.</p>
+                <div class="footer-badges">
+                    <span class="trust-badge"><span class="material-icons">verified_user</span> Secure SSL</span>
+                    <span class="trust-badge"><span class="material-icons">receipt_long</span> Tax Deductible</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const searchInput = document.querySelector('.search-box input');
+            const categorySelect = document.querySelector('select[aria-label="Category Filter"]');
+            const locationSelect = document.querySelector('select[aria-label="Location Filter"]');
+            const urgentToggle = document.querySelector('.urgent-toggle input');
+
+            const cards = document.querySelectorAll('.campaign-card');
+            const noResultsMsg = document.getElementById('noResults');
+
+            function filterCampaigns() {
+                const searchTerm = searchInput.value.toLowerCase().trim();
+                const activeCategory = categorySelect.value;
+                const activeLocation = locationSelect.value;
+                const isUrgentOnly = urgentToggle.checked;
+
+                let visibleCount = 0;
+                cards.forEach(card => {
+                    const title = card.querySelector('h3').textContent.toLowerCase();
+                    const pitch = card.querySelector('.campaign-pitch').textContent.toLowerCase();
+                    const cardCategory = card.getAttribute('data-category');
+                    const cardLocation = card.getAttribute('data-location');
+                    const cardUrgent = card.getAttribute('data-urgent') === 'true';
+                    const matchesSearch = title.includes(searchTerm) || pitch.includes(searchTerm);
+                    const matchesCategory = (activeCategory === 'all') || (cardCategory === activeCategory);
+                    const matchesLocation = (activeLocation === 'all') || (cardLocation === activeLocation);
+                    const matchesUrgent = !isUrgentOnly || cardUrgent;
+
+                    if (matchesSearch && matchesCategory && matchesLocation && matchesUrgent) {
+                        card.classList.remove('hidden');
+                        visibleCount++;
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+
+                if (visibleCount === 0) {
+                    noResultsMsg.style.display = 'block';
+                } else {
+                    noResultsMsg.style.display = 'none';
+                }
+
+                if (typeof ScrollTrigger !== 'undefined') {
+                    ScrollTrigger.refresh();
+                }
+            }
+
+            searchInput.addEventListener('input', filterCampaigns);
+            categorySelect.addEventListener('change', filterCampaigns);
+            locationSelect.addEventListener('change', filterCampaigns);
+            urgentToggle.addEventListener('change', filterCampaigns);
+
+        });
+        document.addEventListener('DOMContentLoaded', () => {
+            const track = document.getElementById('testimonialTrack');
+            const cards = track.querySelectorAll('.testimonial-card');
+
+            if (cards.length === 0) return;
+
+            let currentIndex = 0;
+            const cardWidth = 300;
+            const gap = 20;
+            const moveAmount = cardWidth + gap;
+
+            const scrollIntervalTime = 3000;
+
+            function moveToNextSlide() {
+                currentIndex++;
+
+                if (currentIndex >= cards.length) {
+                    track.style.transition = 'none';
+                    currentIndex = 0;
+                    track.style.transform = `translateX(0px)`;
+
+                    track.offsetHeight;
+                    track.style.transition = 'transform 0.8s cubic-bezier(0.25, 1, 0.5, 1)';
+                } else {
+                    track.style.transform = `translateX(-${currentIndex * moveAmount}px)`;
+                }
+            }
+
+            let sliderInterval = setInterval(moveToNextSlide, scrollIntervalTime);
+
+            track.addEventListener('mouseenter', () => clearInterval(sliderInterval));
+            track.addEventListener('mouseleave', () => {
+                sliderInterval = setInterval(moveToNextSlide, scrollIntervalTime);
+            });
+        });
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            faqItems.forEach(item => {
+                const questionBtn = item.querySelector('.faq-question');
+
+                questionBtn.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                    });
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

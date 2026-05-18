@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Fundraising</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="shared.css">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a href="index.html" class="btn-icon home-btn"><span class="material-icons">arrow_back</span> Back to Home</a>
+    <section class="auth-section">
+        <div class="auth-blob blob-1"></div>
+        <div class="auth-blob blob-2"></div>
+
+        <div class="container auth-wrapper">
+            <div class="auth-card">
+
+                <div class="auth-header" id="authHeader">
+                    <button class="auth-tab active" data-target="loginForm">Log In</button>
+                    <button class="auth-tab" data-target="signupForm">Sign Up</button>
+                </div>
+
+                <div class="auth-body">
+
+                    <form id="loginForm" class="auth-form active-form" novalidate>
+                        <div class="form-header">
+                            <h2>Welcome Back</h2>
+                            <p>Sign in to continue your impact journey.</p>
+                        </div>
+                        <div class="role-selector">
+                            <p class="role-label">Log in to my account as a:</p>
+                            <div class="role-cards">
+                                <label class="role-card active">
+                                    <input type="radio" name="loginRole" value="donor" checked>
+                                    <span class="material-icons">volunteer_activism</span>
+                                    <span>Donor</span>
+                                </label>
+                                <label class="role-card">
+                                    <input type="radio" name="loginRole" value="volunteer">
+                                    <span class="material-icons">group</span>
+                                    <span>Volunteer</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <span class="material-icons input-icon">mail</span>
+                            <input type="email" id="loginEmail" placeholder="Email Address" required>
+                            <div class="error-msg"></div>
+                        </div>
+
+                        <div class="input-group">
+                            <span class="material-icons input-icon">lock</span>
+                            <input type="password" id="loginPassword" placeholder="Password" required>
+                            <button type="button" class="toggle-password"><span
+                                    class="material-icons">visibility_off</span></button>
+                            <div class="error-msg"></div>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="remember-me">
+                                <input type="checkbox"> <span>Remember me</span>
+                            </label>
+                            <a href="#" id="forgotBtn" class="text-link">Forgot Password?</a>
+                        </div>
+
+                        <button type="submit" class="btn-smooth full-width">Sign In</button>
+                    </form>
+
+
+                    <form id="signupForm" class="auth-form" novalidate>
+                        <div class="form-header">
+                            <h2>Create an Account</h2>
+                            <p>Join our community of changemakers.</p>
+                        </div>
+
+                        <div class="role-selector">
+                            <p class="role-label">I want to join as a:</p>
+                            <div class="role-cards">
+                                <label class="role-card active">
+                                    <input type="radio" name="signupRole" value="donor" checked>
+                                    <span class="material-icons">volunteer_activism</span>
+                                    <span>Donor</span>
+                                </label>
+                                <label class="role-card">
+                                    <input type="radio" name="signupRole" value="volunteer">
+                                    <span class="material-icons">group</span>
+                                    <span>Volunteer</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <span class="material-icons input-icon">person</span>
+                            <input type="text" id="signupName" placeholder="Full Name" required>
+                            <div class="error-msg"></div>
+                        </div>
+
+                        <div class="input-group">
+                            <span class="material-icons input-icon">mail</span>
+                            <input type="email" id="signupEmail" placeholder="Email Address" required>
+                            <div class="error-msg"></div>
+                        </div>
+
+                        <div class="input-group">
+                            <span class="material-icons input-icon">lock</span>
+                            <input type="password" id="signupPassword" placeholder="Create Password" required>
+                            <button type="button" class="toggle-password"><span
+                                    class="material-icons">visibility_off</span></button>
+                            <div class="error-msg"></div>
+                        </div>
+
+                        <button type="submit" class="btn-smooth full-width">Create Account</button>
+                    </form>
+
+
+                    <form id="forgotForm" class="auth-form" novalidate>
+                        <div class="form-header">
+                            <h2>Reset Password</h2>
+                            <p>Enter your email and we'll send you a recovery link.</p>
+                        </div>
+
+                        <div class="input-group">
+                            <span class="material-icons input-icon">mail</span>
+                            <input type="email" id="forgotEmail" placeholder="Email Address" required>
+                            <div class="error-msg"></div>
+                        </div>
+
+                        <button type="submit" class="btn-primary full-width">Send Recovery Link</button>
+
+                        <div class="form-footer">
+                            <a href="#" id="backToLoginBtn" class="text-link"><span
+                                    class="material-icons">arrow_back</span> Back to Log In</a>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const tabs = document.querySelectorAll('.auth-tab');
+            const forms = document.querySelectorAll('.auth-form');
+            const authHeader = document.getElementById('authHeader');
+            const forgotBtn = document.getElementById('forgotBtn');
+            const backToLoginBtn = document.getElementById('backToLoginBtn');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    forms.forEach(f => f.classList.remove('active-form'));
+                    tab.classList.add('active');
+                    document.getElementById(tab.getAttribute('data-target')).classList.add('active-form');
+                });
+            });
+
+            forgotBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                forms.forEach(f => f.classList.remove('active-form'));
+                document.getElementById('forgotForm').classList.add('active-form');
+                authHeader.style.opacity = '0';
+                authHeader.style.pointerEvents = 'none';
+            });
+
+            backToLoginBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                forms.forEach(f => f.classList.remove('active-form'));
+                document.getElementById('loginForm').classList.add('active-form');
+                authHeader.style.opacity = '1';
+                authHeader.style.pointerEvents = 'all';
+                tabs[0].classList.add('active');
+                tabs[1].classList.remove('active');
+            });
+
+            const roleGroups = document.querySelectorAll('.role-cards');
+
+            roleGroups.forEach(group => {
+                const cards = group.querySelectorAll('.role-card');
+
+                cards.forEach(card => {
+                    card.addEventListener('click', () => {
+                        cards.forEach(c => c.classList.remove('active'));
+                        card.classList.add('active');
+                    });
+                });
+            });
+
+            const toggleBtns = document.querySelectorAll('.toggle-password');
+            toggleBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const input = btn.previousElementSibling;
+                    const icon = btn.querySelector('.material-icons');
+
+                    if (input.type === 'password') {
+                        input.type = 'text';
+                        icon.textContent = 'visibility';
+                    } else {
+                        input.type = 'password';
+                        icon.textContent = 'visibility_off';
+                    }
+                });
+            });
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            function validateField(input, condition, errorMsgText) {
+                const group = input.parentElement;
+                const errorDiv = group.querySelector('.error-msg');
+
+                if (condition) {
+                    group.classList.remove('invalid');
+                    group.classList.add('valid');
+                    return true;
+                } else {
+                    group.classList.remove('valid');
+                    group.classList.add('invalid');
+                    errorDiv.textContent = errorMsgText;
+                    return false;
+                }
+            }
+
+            const signupForm = document.getElementById('signupForm');
+            const sName = document.getElementById('signupName');
+            const sEmail = document.getElementById('signupEmail');
+            const sPass = document.getElementById('signupPassword');
+
+            signupForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const isNameValid = validateField(sName, sName.value.trim().length >= 2, "Please enter your full name.");
+                const isEmailValid = validateField(sEmail, emailRegex.test(sEmail.value), "Please enter a valid email address.");
+                const isPassValid = validateField(sPass, sPass.value.length >= 8, "Password must be at least 8 characters.");
+
+                if (isNameValid && isEmailValid && isPassValid) {
+                    const selectedRole = document.querySelector('input[name="signupRole"]:checked').value; console.log(`Success! Creating ${selectedRole} account...`);
+                    forms.forEach(f => f.classList.remove('active-form'));
+                    document.getElementById('loginForm').classList.add('active-form');
+                    authHeader.style.opacity = '1';
+                    authHeader.style.pointerEvents = 'all';
+                    tabs[0].classList.add('active');
+                    tabs[1].classList.remove('active');
+                }
+            });
+
+            const loginForm = document.getElementById('loginForm');
+            const lEmail = document.getElementById('loginEmail');
+            const lPass = document.getElementById('loginPassword');
+
+            loginForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const isEmailValid = validateField(lEmail, emailRegex.test(lEmail.value), "Please enter a valid email address.");
+                const isPassValid = validateField(lPass, lPass.value.length > 0, "Please enter your password.");
+
+                if (isEmailValid && isPassValid) {
+                    const email = document.getElementById('loginEmail').value;
+                    sessionStorage.setItem("userMail", email);
+                    const loginRole = document.querySelector('input[name="loginRole"]:checked').value;
+                    if (loginRole == 'donor') {
+                        window.location.href = 'doner-dashboard.html'
+                    }
+                    else if (loginRole == 'volunteer') {
+                        window.location.href = 'volunteer-dashboard.html'
+                    }
+                    else {
+                        alert("Please select a valid Role, to redirect to respective dashboards")
+                    }
+                }
+            });
+
+            const forgotForm = document.getElementById('forgotForm');
+            const fEmail = document.getElementById('forgotEmail');
+
+            forgotForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const isEmailValid = validateField(fEmail, emailRegex.test(fEmail.value), "Please enter a valid email address.");
+
+                if (isEmailValid) {
+                    window.location.href = '404page.html'
+                }
+            });
+
+            document.querySelectorAll('input').forEach(input => {
+                input.addEventListener('input', () => {
+                    input.parentElement.classList.remove('invalid');
+                });
+            });
+
+        });
+    </script>
+</body>
+
+</html>
